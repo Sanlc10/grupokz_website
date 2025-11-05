@@ -1,0 +1,220 @@
+{
+  "design_system": {
+    "overview": {
+      "style": "Modern SaaS/Community Platform",
+      "aesthetic": "Clean, professional, trust-building",
+      "target_audience": "Entrepreneurs, innovators, startup founders"
+    },
+    "color_palette": {
+      "primary": {
+        "color": "Deep forest green",
+        "usage": "CTAs, headers, trust badges, key sections",
+        "psychology": "Trust, growth, stability, professionalism"
+      },
+      "secondary": {
+        "color": "Cream/off-white",
+        "usage": "Background, card backgrounds"
+      },
+      "accent": {
+        "color": "White",
+        "usage": "Text on dark backgrounds, card surfaces"
+      },
+      "text": {
+        "primary": "Very dark gray/black",
+        "secondary": "Medium gray"
+      }
+    },
+    "typography": {
+      "hierarchy": {
+        "h1": {
+          "size": "Very large (48-64px equivalent)",
+          "weight": "Bold/Black",
+          "usage": "Hero headlines",
+          "style": "Short, punchy, value-driven"
+        },
+        "h2": {
+          "size": "Large (36-48px equivalent)",
+          "weight": "Bold",
+          "usage": "Section headers"
+        },
+        "h3": {
+          "size": "Medium-large (24-32px equivalent)",
+          "weight": "Semibold/Bold",
+          "usage": "Card titles, benefit headers"
+        },
+        "body": {
+          "size": "Medium (16-18px equivalent)",
+          "weight": "Regular",
+          "line_height": "Generous (1.6-1.8)"
+        },
+        "small": {
+          "size": "Small (14px equivalent)",
+          "usage": "Captions, labels"
+        }
+      },
+      "font_family": "Modern sans-serif (likely Inter, Poppins, or similar)",
+      "characteristics": "Clean, highly readable, professional"
+    },
+    "spacing_system": {
+      "sections": "Large vertical padding (80-120px)",
+      "cards": "Medium padding (24-32px)",
+      "elements": "Consistent 16px/24px/32px rhythm",
+      "grid_gaps": "24-32px between cards"
+    },
+    "component_library": {
+      "hero_section": {
+        "structure": "Centered content with headline, subheadline, CTA",
+        "elements": [
+          "Large bold headline (2 lines max)",
+          "Supporting subheadline (1-2 sentences)",
+          "Primary CTA button",
+          "Optional: decorative profile images floating in corners"
+        ],
+        "background": "Light/cream color",
+        "alignment": "Center-aligned text"
+      },
+      "trust_badge_bar": {
+        "structure": "Full-width horizontal band",
+        "background": "Primary dark green",
+        "content": "Logo grid of recognized brands (4-5 logos)",
+        "logo_treatment": "White/monochrome versions, evenly spaced",
+        "purpose": "Social proof through brand recognition"
+      },
+      "benefit_cards": {
+        "layout": "Grid (2-3 columns)",
+        "card_style": {
+          "background": "White with subtle shadow OR primary green",
+          "padding": "Medium-generous (24-32px)",
+          "border_radius": "Slight (4-8px)",
+          "icon": "Simple line icon at top",
+          "title": "Bold, clear benefit statement",
+          "description": "2-3 lines of supporting text",
+          "cta": "Small button or link with arrow"
+        },
+        "variants": [
+          "White cards with green CTAs",
+          "Green cards with white text and CTAs"
+        ]
+      },
+      "pricing_tiers": {
+        "layout": "Vertical stacked or side-by-side cards",
+        "elements": [
+          "Large price with $ symbol",
+          "Status badge (e.g., 'Invested', 'Investing')",
+          "Brief description (2-3 lines)",
+          "CTA button"
+        ],
+        "hierarchy": "Primary tier has green background with 'Invested' badge"
+      },
+      "feature_grid": {
+        "layout": "4-column grid on desktop",
+        "card_structure": {
+          "icon": "Simple icon at top (stroke style)",
+          "title": "Feature name",
+          "description": "Brief 2-3 line description",
+          "visual_style": "Minimal, icon-first"
+        }
+      },
+      "testimonial_section": {
+        "layout": "Grid of cards (2x2 or 2x3)",
+        "card_elements": [
+          "Small circular profile photo",
+          "Name and title/role",
+          "Quote text (3-4 lines)",
+          "Subtle card background with border or shadow"
+        ],
+        "style": "Clean, photo-first for authenticity"
+      },
+      "founder_message": {
+        "layout": "Split layout or full-width",
+        "elements": [
+          "Section header in quotes",
+          "Large lifestyle photo (founder with laptop, plants, casual setting)",
+          "Warm, approachable aesthetic"
+        ],
+        "purpose": "Human connection and trust"
+      },
+      "faq_section": {
+        "structure": "Accordion-style list",
+        "styling": {
+          "questions": "Bold text with expand icons",
+          "answers": "Collapsible content",
+          "dividers": "Subtle lines between items"
+        }
+      },
+      "buttons": {
+        "primary": {
+          "background": "Deep green",
+          "text": "White",
+          "padding": "Medium (12-16px vertical, 24-32px horizontal)",
+          "border_radius": "Slight (4-6px)",
+          "text_style": "Medium weight, may include arrow →"
+        },
+        "secondary": {
+          "style": "Outlined or text-only with arrow",
+          "color": "Primary green"
+        },
+        "states": {
+          "hover": "Slightly darker shade or subtle lift",
+          "active": "Even darker"
+        }
+      }
+    },
+    "layout_patterns": {
+      "page_structure": [
+        "Header/Navigation (logo left, menu center, CTA right)",
+        "Hero section (full-width, centered)",
+        "Trust badge bar (full-width dark band)",
+        "Benefits section with grid",
+        "Pricing section",
+        "Features grid",
+        "Social proof (founder message or testimonials)",
+        "FAQ section",
+        "Footer (links, legal)"
+      ],
+      "width": "Container max-width ~1200-1400px, generous side margins",
+      "responsive": "Stacks to single column on mobile, maintains hierarchy"
+    },
+    "visual_elements": {
+      "icons": {
+        "style": "Outline/stroke style, minimal",
+        "usage": "Feature cards, benefit cards",
+        "consistency": "Uniform stroke width"
+      },
+      "images": {
+        "profile_photos": "Circular crops, small-medium size",
+        "lifestyle_photos": "Large, warm, professional but approachable",
+        "treatment": "Natural colors, slightly desaturated for cohesion"
+      },
+      "shadows": {
+        "cards": "Subtle (0 2px 8px rgba(0,0,0,0.08))",
+        "buttons": "Very subtle or none",
+        "usage": "Minimal, maintains clean aesthetic"
+      },
+      "borders": {
+        "style": "Very subtle or none",
+        "usage": "Card separation when needed"
+      }
+    },
+    "design_principles": {
+      "hierarchy": "Clear visual hierarchy through size, weight, color contrast",
+      "whitespace": "Generous spacing for breathing room and focus",
+      "consistency": "Repeated patterns and components throughout",
+      "trust": "Social proof elements (logos, testimonials, founder message)",
+      "clarity": "Direct, benefit-focused copy with clear CTAs",
+      "professionalism": "Polished but not corporate, approachable"
+    },
+    "content_patterns": {
+      "headlines": "Action-oriented, benefit-focused, 5-10 words",
+      "subheadlines": "Clarifying, expands on headline, 1-2 sentences",
+      "body_copy": "Concise, scannable, 2-3 lines per paragraph",
+      "cta_text": "Active verbs (Join, Learn, Get Started, Details)",
+      "tone": "Professional, empowering, community-focused"
+    },
+    "responsive_behavior": {
+      "desktop": "Multi-column grids, side-by-side layouts",
+      "tablet": "2-column grids, maintained spacing",
+      "mobile": "Single column stack, full-width cards, larger touch targets"
+    }
+  }
+}
